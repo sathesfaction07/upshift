@@ -1,0 +1,12 @@
+{
+ "name": "focused-dot-io/ai-custom-chatbot-data-pipeline",
+ "commit": "4ab79e8491fe255d369f51a996c4cd3269aa6dd6",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_text_cleaner.TextCleanerTest::test_remove_specific_characters",
+  "tests.test_text_cleaner.TextCleanerTest::test_removes_emojis",
+  "tests.test_text_cleaner.TextCleanerTest::test_replace_contractions",
+  "tests.test_utils.TestUtils::test_transform_source_docs",
+  "tests.test_utils.TestUtils::test_transform_source_docs_with_content"
+ ]
+}

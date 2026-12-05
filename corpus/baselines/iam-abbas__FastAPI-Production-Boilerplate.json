@@ -1,0 +1,16 @@
+{
+ "name": "iam-abbas/FastAPI-Production-Boilerplate",
+ "commit": "e6aee9a927795ac6dedda4f936f9a411b6ef86b7",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.core.security.test_access_control::test_access_control",
+  "tests.core.security.test_access_control::test_access_control_multiple_resources",
+  "tests.core.security.test_jwt_handler.TestJWTHandler::test_decode",
+  "tests.core.security.test_jwt_handler.TestJWTHandler::test_decode_error",
+  "tests.core.security.test_jwt_handler.TestJWTHandler::test_decode_expired",
+  "tests.core.security.test_jwt_handler.TestJWTHandler::test_decode_expired_error",
+  "tests.core.security.test_jwt_handler.TestJWTHandler::test_encode",
+  "tests.core.security.test_password::test_password_hashing",
+  "tests.core.security.test_password::test_password_verification"
+ ]
+}

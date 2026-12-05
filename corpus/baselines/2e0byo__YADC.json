@@ -1,0 +1,18 @@
+{
+ "name": "2e0byo/YADC",
+ "commit": "043a31b9d55774117efd81c6a3c31648ae2ee2b8",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_browser::test_dump_errors",
+  "tests.test_cli::test_cli",
+  "tests.test_humanlike::test_randsleep[0.01]",
+  "tests.test_humanlike::test_randsleep[0.1]",
+  "tests.test_humanlike::test_randsleep[100]",
+  "tests.test_humanlike::test_randsleep[10]",
+  "tests.test_humanlike::test_randsleep[1]",
+  "tests.test_humanlike::test_randsleep[20]",
+  "tests.test_humanlike::test_randsleep[2]",
+  "tests.test_humanlike::test_randsleep[5]",
+  "tests.test_humanlike::test_randsleep[7]"
+ ]
+}

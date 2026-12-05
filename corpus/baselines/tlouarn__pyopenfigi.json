@@ -1,0 +1,31 @@
+{
+ "name": "tlouarn/pyopenfigi",
+ "commit": "d69f997a07dc168b54f83311fde4f14ff045445e",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_models.test_mapping_job::test_id_type_requires_security_type_2[BASE_TICKER]",
+  "tests.test_models.test_mapping_job::test_id_type_requires_security_type_2[ID_EXCH_SYMBOL]",
+  "tests.test_models.test_mapping_job::test_security_type_2_requires_expiration[Option]",
+  "tests.test_models.test_mapping_job::test_security_type_2_requires_expiration[Warrant]",
+  "tests.test_models.test_mapping_job::test_security_type_2_requires_maturity",
+  "tests.test_models.test_nullable_date_interval::test_dates_should_be_correctly_serialized[expiration0-{\"expiration\": [\"2023-01-01\", \"2023-12-31\"]}]",
+  "tests.test_models.test_nullable_date_interval::test_dates_should_be_correctly_serialized[expiration1-{\"expiration\": [null, \"2023-12-31\"]}]",
+  "tests.test_models.test_nullable_date_interval::test_dates_should_be_correctly_serialized[expiration2-{\"expiration\": [\"2023-01-01\", null]}]",
+  "tests.test_models.test_nullable_date_interval::test_invalid_inputs_should_raise_exception[expiration0]",
+  "tests.test_models.test_nullable_date_interval::test_invalid_inputs_should_raise_exception[expiration1]",
+  "tests.test_models.test_nullable_date_interval::test_invalid_inputs_should_raise_exception[expiration2]",
+  "tests.test_models.test_nullable_date_interval::test_invalid_inputs_should_raise_exception[expiration3]",
+  "tests.test_models.test_nullable_date_interval::test_valid_inputs_should_instantiate[expiration0]",
+  "tests.test_models.test_nullable_date_interval::test_valid_inputs_should_instantiate[expiration1]",
+  "tests.test_models.test_nullable_date_interval::test_valid_inputs_should_instantiate[expiration2]",
+  "tests.test_models.test_nullable_number_interval::test_invalid_inputs_should_raise_exception[strike0]",
+  "tests.test_models.test_nullable_number_interval::test_invalid_inputs_should_raise_exception[strike1]",
+  "tests.test_models.test_nullable_number_interval::test_invalid_inputs_should_raise_exception[strike2]",
+  "tests.test_models.test_nullable_number_interval::test_invalid_inputs_should_raise_exception[strike3]",
+  "tests.test_models.test_nullable_number_interval::test_valid_inputs_should_instantiate[strike0]",
+  "tests.test_models.test_nullable_number_interval::test_valid_inputs_should_instantiate[strike1]",
+  "tests.test_models.test_nullable_number_interval::test_valid_inputs_should_instantiate[strike2]",
+  "tests.test_wrapper::test_headers",
+  "tests.test_wrapper::test_map_too_many_jobs_in_one_request"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "name": "uScheduleMe/uoapi",
+ "commit": "b0734570cad0ab9b52a69154dc677a095673dd27",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.course.test_regress::test_courses",
+  "tests.course.test_regress::test_subjects",
+  "tests.timetable.test_query_timetable.TestTimetableParse::test_course_examples",
+  "tests.timetable.test_query_timetable.TestTimetableQuery::test_available_terms",
+  "tests.timetable.test_query_timetable.TestTimetableQuery::test_context",
+  "tests.timetable.test_query_timetable.TestTimetableQuery::test_format_form",
+  "tests.timetable.test_query_timetable.TestTimetableQuery::test_init",
+  "tests.timetable.test_query_timetable.TestTimetableQuery::test_normalize_args"
+ ]
+}

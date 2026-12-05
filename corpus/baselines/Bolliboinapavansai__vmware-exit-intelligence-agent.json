@@ -1,0 +1,28 @@
+{
+ "name": "Bolliboinapavansai/vmware-exit-intelligence-agent",
+ "commit": "258c1b5cb5a25980ecb23ed4bf6c33e2bd776d8c",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_phase1_contract.TestPhase1CategoryVocabulary::test_allowed_categories_locked",
+  "tests.test_phase1_contract.TestPhase1CategoryVocabulary::test_invalid_categories_rejected",
+  "tests.test_phase1_contract.TestPhase1Complexity::test_large_disk_rehost",
+  "tests.test_phase1_contract.TestPhase1Complexity::test_many_snapshots_rehost",
+  "tests.test_phase1_contract.TestPhase1Complexity::test_multiple_nics_rehost",
+  "tests.test_phase1_contract.TestPhase1Complexity::test_tools_not_running_rehost",
+  "tests.test_phase1_contract.TestPhase1ConfidenceEnumeration::test_allowed_confidences_locked",
+  "tests.test_phase1_contract.TestPhase1ConfidenceEnumeration::test_numeric_confidences_rejected",
+  "tests.test_phase1_contract.TestPhase1ConservativeDefault::test_unknown_vm_defaults_keep",
+  "tests.test_phase1_contract.TestPhase1Determinism::test_deterministic_classification",
+  "tests.test_phase1_contract.TestPhase1LegacyOS::test_centos6_always_keep",
+  "tests.test_phase1_contract.TestPhase1LegacyOS::test_rhel6_always_keep",
+  "tests.test_phase1_contract.TestPhase1LegacyOS::test_windows_2003_always_keep",
+  "tests.test_phase1_contract.TestPhase1LegacyOS::test_windows_2008_always_keep",
+  "tests.test_phase1_contract.TestPhase1Readonly::test_phase1_no_execution_code",
+  "tests.test_phase1_contract.TestPhase1Readonly::test_sample_output_read_only",
+  "tests.test_phase1_contract.TestPhase1ValidOutput::test_all_categories_valid",
+  "tests.test_phase1_contract.TestPhase1ValidOutput::test_all_confidences_valid",
+  "tests.test_phase1_contract.TestPhase1ZombieDetection::test_powered_on_not_zombie",
+  "tests.test_phase1_contract.TestPhase1ZombieDetection::test_zombie_overrides_all_rules",
+  "tests.test_phase1_contract.TestPhase1ZombieDetection::test_zombie_vm_always_retire"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "name": "BPL-Development-Team/poe-client",
+ "commit": "3b31b0dbed753dac9ef79844eb103b57b5cf865e",
+ "pydantic": "1.10.27",
+ "passed": [
+  "poe_client.client_test.ClientTest::test_complete",
+  "poe_client.client_test.ClientTest::test_get_list",
+  "poe_client.client_test.ClientTest::test_no_result_field",
+  "poe_client.client_test.ClientTest::test_no_token",
+  "poe_client.client_test.ClientTest::test_wrong_status",
+  "poe_client.client_test.PublicStashTest::test_basic",
+  "poe_client.client_test.PublicStashTest::test_next_change_id"
+ ]
+}

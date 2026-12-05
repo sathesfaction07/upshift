@@ -1,0 +1,10 @@
+{
+ "name": "yagays/fastapi-ml-template",
+ "commit": "e8f8191212e6dddd38076857283d47d05650b976",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_api::test_api_predict",
+  "tests.test_api::test_api_predict_invalid_input",
+  "tests.test_api::test_healthz"
+ ]
+}

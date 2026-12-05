@@ -1,0 +1,11 @@
+{
+ "name": "valorem-labs-inc/fasteth",
+ "commit": "d773cc8ff5b90617fbac8da65d54a92bb913cf17",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_fasteth::test_ethable_pyable",
+  "tests.test_fasteth::test_explicit",
+  "tests.test_fasteth::test_transaction_dataclass",
+  "tests.test_fasteth::test_version"
+ ]
+}

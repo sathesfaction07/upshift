@@ -1,0 +1,17 @@
+{
+ "name": "Django-Simple-API/django-simple-api",
+ "commit": "9dd203b0899dbe3f736866702858c6e4a017a7e8",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.testcases.pytest_cases.test_parameter_declare.TestParameterDeclare::test_parameter_declare_1",
+  "tests.testcases.pytest_cases.test_parameter_declare.TestParameterDeclare::test_parameter_declare_2",
+  "tests.testcases.pytest_cases.test_parameter_declare.TestParameterDeclare::test_parameter_declare_3",
+  "tests.testcases.pytest_cases.test_parameter_declare.TestParameterDeclare::test_parameter_declare_4",
+  "tests.testcases.pytest_cases.test_parameter_declare.TestParameterDeclare::test_parameter_declare_5",
+  "tests.testcases.pytest_cases.test_utils::test_merge_query_dict[query_dict0-result0]",
+  "tests.testcases.pytest_cases.test_utils::test_reformat_pattern[pattern0-]",
+  "tests.testcases.pytest_cases.test_utils::test_reformat_pattern[pattern1-{user}]",
+  "tests.testcases.pytest_cases.test_utils::test_reformat_pattern[pattern2-{user}]",
+  "tests.testcases.pytest_cases.test_utils::test_reformat_pattern[pattern3-{user}]"
+ ]
+}

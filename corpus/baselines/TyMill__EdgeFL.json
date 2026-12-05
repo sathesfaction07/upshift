@@ -1,0 +1,26 @@
+{
+ "name": "TyMill/EdgeFL",
+ "commit": "9177b4427b663781fd8125a93eb7cabbc15b5c6e",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_agents::test_agent_coordinator_weighted_aggregation",
+  "tests.test_agents::test_agent_state_transitions_from_observe_act_update",
+  "tests.test_agents::test_participation_policy_skips_agent",
+  "tests.test_data_generation::test_generate_environmental_data_changes_with_different_seed",
+  "tests.test_data_generation::test_generate_environmental_data_is_deterministic_with_seed",
+  "tests.test_data_generation::test_generate_environmental_data_rejects_invalid_sample_count",
+  "tests.test_environment_events::test_churn_scenario_applies_availability_deterministically",
+  "tests.test_environment_events::test_scenarios_apply_trust_and_energy_with_fixed_seed",
+  "tests.test_federated_server::test_fedavg_round_accepts_participant_subset",
+  "tests.test_federated_server::test_fedavg_weighted_aggregation[client_sizes0]",
+  "tests.test_federated_server::test_fedavg_weighted_aggregation[client_sizes1]",
+  "tests.test_federated_server::test_federated_round_integration_matches_manual_average",
+  "tests.test_metrics::test_agent_coordinator_metrics_keys_stable_across_rounds",
+  "tests.test_metrics::test_agent_coordinator_records_metrics_keys",
+  "tests.test_metrics::test_metrics_functions_smoke",
+  "tests.test_metrics::test_simulation_result_exposes_history_and_final_metrics",
+  "tests.test_models_interface::test_client_node_accepts_factory_and_syncs_weights",
+  "tests.test_models_interface::test_client_node_rejects_non_base_model",
+  "tests.test_models_interface::test_client_node_trains_and_updates_weights"
+ ]
+}

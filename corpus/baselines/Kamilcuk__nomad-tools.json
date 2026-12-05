@@ -1,0 +1,22 @@
+{
+ "name": "Kamilcuk/nomad-tools",
+ "commit": "c707f5eabd3d696b94f6d895e5db0f0ddead0b65",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.unit.test_common::test_andjoin",
+  "tests.unit.test_common::test_common_cached_property",
+  "tests.unit.test_datadict::test_datadict_any",
+  "tests.unit.test_datadict::test_datadict_collect",
+  "tests.unit.test_datadict::test_datadict_inherit",
+  "tests.unit.test_datadict::test_datadict_nested",
+  "tests.unit.test_datadict::test_datadict_simple",
+  "tests.unit.test_datadict::test_datadict_strmember",
+  "tests.unit.test_datadict::test_datadict_todict",
+  "tests.unit.test_datadict::test_datadict_tolist",
+  "tests.unit.test_nomad_gitlab_runner::test_entry_gitlab_runner_templater",
+  "tests.unit.test_nomad_vardir::test_entry_vardir_test2",
+  "tests.unit.test_nomad_vardir::test_units",
+  "tests.unit.test_nomad_watch::test_entry_watch_multiple_log",
+  "tests.unit.test_types::test_fromisoformat"
+ ]
+}

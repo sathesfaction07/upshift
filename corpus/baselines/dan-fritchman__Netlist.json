@@ -1,0 +1,27 @@
+{
+ "name": "dan-fritchman/Netlist",
+ "commit": "56790e83efd50725f8648f1afa3e3634d49e022d",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_netlist::test_instance",
+  "tests.test_netlist::test_instance_parens",
+  "tests.test_netlist::test_model_family",
+  "tests.test_netlist::test_model_with_parens",
+  "tests.test_netlist::test_names_including_keywords",
+  "tests.test_netlist::test_nested_subckt_def",
+  "tests.test_netlist::test_param_values",
+  "tests.test_netlist::test_parse_capital_param",
+  "tests.test_netlist::test_primitive",
+  "tests.test_netlist::test_protection",
+  "tests.test_netlist::test_spectre_exprs",
+  "tests.test_netlist::test_spectre_midstream_comment",
+  "tests.test_netlist::test_spectre_multiply_starting_continuation",
+  "tests.test_netlist::test_spice_exprs",
+  "tests.test_netlist::test_spice_function_def",
+  "tests.test_netlist::test_spice_include",
+  "tests.test_netlist::test_subckt_def",
+  "tests.test_netlist::test_version",
+  "tests.test_netlist::test_write1",
+  "tests.test_netlist::test_write2"
+ ]
+}

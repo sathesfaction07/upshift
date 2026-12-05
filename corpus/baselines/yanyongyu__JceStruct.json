@@ -1,0 +1,30 @@
+{
+ "name": "yanyongyu/JceStruct",
+ "commit": "3d17829db56f2b5f3f96b4a5d01d2a9b67759f51",
+ "pydantic": "1.10.27",
+ "passed": [
+  "tests.test_struct.TestStruct::test_sruct_list_decode",
+  "tests.test_struct.TestStruct::test_struct_decode",
+  "tests.test_struct.TestStruct::test_struct_encode",
+  "tests.test_struct.TestStruct::test_struct_nested_decode",
+  "tests.test_struct.TestStruct::test_struct_nested_encode",
+  "tests.test_types.TestTypes::test_bool_decode",
+  "tests.test_types.TestTypes::test_bool_encode",
+  "tests.test_types.TestTypes::test_byte_decode",
+  "tests.test_types.TestTypes::test_byte_encode",
+  "tests.test_types.TestTypes::test_bytes_decode",
+  "tests.test_types.TestTypes::test_bytes_encode",
+  "tests.test_types.TestTypes::test_float_decode",
+  "tests.test_types.TestTypes::test_float_encode",
+  "tests.test_types.TestTypes::test_head_decode",
+  "tests.test_types.TestTypes::test_head_encode",
+  "tests.test_types.TestTypes::test_int_decode",
+  "tests.test_types.TestTypes::test_int_encode",
+  "tests.test_types.TestTypes::test_list_decode",
+  "tests.test_types.TestTypes::test_list_encode",
+  "tests.test_types.TestTypes::test_map_decode",
+  "tests.test_types.TestTypes::test_map_encode",
+  "tests.test_types.TestTypes::test_string_decode",
+  "tests.test_types.TestTypes::test_string_encode"
+ ]
+}

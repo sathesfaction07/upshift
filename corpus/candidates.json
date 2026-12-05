@@ -1,0 +1,3245 @@
+[
+ {
+  "nameWithOwner": "fiatrete/OpenDAN-Personal-AI-OS",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 7531,
+  "stargazerCount": 2068,
+  "pushedAt": "2026-03-28T18:09:00Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f0bdd26b087a4b506d37a5d893639557d06d942d"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "ruc-datalab/EvoOntology",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 15190,
+  "stargazerCount": 1384,
+  "pushedAt": "2026-11-29T09:07:18Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "379f61144bd7a3351819b828194ec91d86e2bb6d"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "timothycrosley/streamdeck-ui",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5567,
+  "stargazerCount": 1273,
+  "pushedAt": "2024-04-28T16:28:55Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ce80dafd5e4bf7dc7578a70615b05ad885782061"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "jointakahe/takahe",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5209,
+  "stargazerCount": 1171,
+  "pushedAt": "2024-08-28T13:32:13Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d45f22c9c2f5e4feec9f9692c36b8385d51ec981"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "15r10nk/inline-snapshot",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 16562,
+  "stargazerCount": 757,
+  "pushedAt": "2026-11-26T07:56:58Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4542e42a585c99005debb32a9ac75eddc9125ee5"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "amosjyng/langchain-visualizer",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 6742,
+  "stargazerCount": 736,
+  "pushedAt": "2024-03-06T02:59:14Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e51a63e5842a02548927532e1926c2b409ba43d1"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "iam-abbas/FastAPI-Production-Boilerplate",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 495,
+  "stargazerCount": 617,
+  "pushedAt": "2023-10-05T13:58:38Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e6aee9a927795ac6dedda4f936f9a411b6ef86b7"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "bdd100k/bdd100k",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 10581,
+  "stargazerCount": 580,
+  "pushedAt": "2024-03-09T10:30:02Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9ac17c6c7c51d2fc83065fccd707cd5b1882a293"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Ljzd-PRO/nonebot-plugin-mystool",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2088,
+  "stargazerCount": 453,
+  "pushedAt": "2026-03-25T15:16:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ac2e1242764282079e2d393c1dbc3168c9a40f34"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "basnijholt/home-assistant-streamdeck-yaml",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1183,
+  "stargazerCount": 385,
+  "pushedAt": "2026-12-02T23:27:47Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a87daa4be81c10b7c72b238fb69f90b08d0f0e17"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "bookingcom/upliftml",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3735,
+  "stargazerCount": 339,
+  "pushedAt": "2023-03-23T16:50:16Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "35b83439eecc2074e1d4fb0bd230da963e632ee1"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "blob42/Instrukt",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3937,
+  "stargazerCount": 329,
+  "pushedAt": "2025-05-14T03:06:35Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8df84aa4d0a44bee398f0527f7aba68ccd25e2a3"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "steamship-core/python-client",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 4789,
+  "stargazerCount": 323,
+  "pushedAt": "2024-02-14T13:31:25Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "62b3f9659fd43ce4fe62103b6488514259d1956f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "vaibkumr/prompt-optimizer",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5627,
+  "stargazerCount": 316,
+  "pushedAt": "2024-02-05T01:30:07Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e57a6283cda1491cd8dd00fd9e29b10735fc5806"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "v7labs/benchllm",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 57,
+  "stargazerCount": 264,
+  "pushedAt": "2023-08-11T17:07:15Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0b9d133a531538270e447b1e7ee1b8bb710a4061"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "zhiyuanyou/DeQA-Score",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1370,
+  "stargazerCount": 259,
+  "pushedAt": "2026-07-11T10:58:18Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4342013af7fa5f450bb3a0cc8e135a61928d50bf"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "codemation/pydbantic",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 351,
+  "stargazerCount": 240,
+  "pushedAt": "2023-10-03T08:00:16Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1f042ec31446cad4f78a4adbfce3005347f3a7c6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "prostomarkeloff/vkwave",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 4938,
+  "stargazerCount": 228,
+  "pushedAt": "2024-12-07T17:39:47Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9b3f4d25d25b6eb503f4d180b53a611ca5dd45f5"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "kroo/wyzecam",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 822,
+  "stargazerCount": 212,
+  "pushedAt": "2023-03-01T18:14:28Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2313de655cbde6aebb476acb33e62a359a39128e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "cap-ntu/ML-Model-CI",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5630,
+  "stargazerCount": 198,
+  "pushedAt": "2023-03-06T17:29:02Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f77635e469477b640a5c2d9b7ad3fe13374ce59e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "barrycarey/RedditRepostSleuth",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2244,
+  "stargazerCount": 189,
+  "pushedAt": "2026-09-04T15:59:43Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39da3dca234d859dcd8c6bcf0855d3423b25a7a4"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Kludex/fastapi-health",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 372,
+  "stargazerCount": 188,
+  "pushedAt": "2023-07-30T18:04:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c81925385d3ffb42b1d81d0bbd5f2e72835249f7"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "hashicorp-forge/grove",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1189,
+  "stargazerCount": 188,
+  "pushedAt": "2026-12-04T16:29:21Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MPL-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fdf8937af0c4e418972ed7e5a3caad94593e9291"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "cognizant-ai-lab/neuro-san",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 13704,
+  "stargazerCount": 170,
+  "pushedAt": "2026-12-04T15:44:00Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "41fced41561c65fd55d030607e3eb49ef519532f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "TkTech/notifico",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2379,
+  "stargazerCount": 161,
+  "pushedAt": "2024-11-12T13:33:37Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cf3154dfd9caddfe1fd50001a41f8a4dd49b8522"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "containerbuildsystem/atomic-reactor",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 9092,
+  "stargazerCount": 139,
+  "pushedAt": "2026-05-25T20:26:48Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e5a55a0854ada603917f0dc26bcf4ca606fd788b"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "DeepExperience/Harness-R1",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 16862,
+  "stargazerCount": 135,
+  "pushedAt": "2026-10-11T16:01:50Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2b3f125710ed14ea8a863e6b39a2eb9951cc7181"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ourzora/offchain",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2073,
+  "stargazerCount": 123,
+  "pushedAt": "2024-08-05T19:03:55Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6d966a368fb8a72be785266d561c7d4a72362c2b"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "aminalaee/mongox",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 720,
+  "stargazerCount": 122,
+  "pushedAt": "2023-03-01T09:00:21Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2b1786c33cc5005c33363b5a3f124cded2486a70"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "r05323028/eyes",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 8567,
+  "stargazerCount": 117,
+  "pushedAt": "2022-08-06T04:52:28Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4af213fe760516b1daac608758742862ed848d7f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "lipe14-ops/brasilapy",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 280,
+  "stargazerCount": 114,
+  "pushedAt": "2023-11-30T08:17:49Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a3fda5af9f524e01a26f3a193a6c107221a46582"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "vangorra/python_withings_api",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 534,
+  "stargazerCount": 112,
+  "pushedAt": "2022-04-22T17:19:35Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "69c21c32449b0900b4837c1299dde0611a0b8c87"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "dbt-labs/dbt-semantic-interfaces",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1346,
+  "stargazerCount": 106,
+  "pushedAt": "2026-04-13T15:15:24Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c2ba16a0c3367d68f5e14d3da1403858b66b6724"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "talperetz/notebook-copilot",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 76,
+  "stargazerCount": 90,
+  "pushedAt": "2023-07-10T17:01:58Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "758d7eca8a41c0b1913f0ecac29c74f0e5afb744"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "GoldenCheetah/sweatpy",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3417,
+  "stargazerCount": 80,
+  "pushedAt": "2022-12-08T12:53:19Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "56016e7dcbcd9b665f7f1a877479a74f0531748a"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "darksidecat/orders_bot",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 226,
+  "stargazerCount": 76,
+  "pushedAt": "2025-07-11T17:42:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2590a92a0b0d2659678ffc77c8568e7e091a5a1a"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "truskovskiyk/pr-reviewer",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 116,
+  "stargazerCount": 73,
+  "pushedAt": "2023-04-18T03:20:45Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5f2fc7d99f06bd9b5c26975455a0098285a91ee6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "epogrebnyak/abacus",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3135,
+  "stargazerCount": 72,
+  "pushedAt": "2024-10-26T17:51:17Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f3b362cb877720d30d9b28e7660643348252c7b0"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "strands-labs/harness-optimizer",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 338,
+  "stargazerCount": 70,
+  "pushedAt": "2026-10-19T21:45:06Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "780d629f8ba70c46cde864780c5b939382c72b2f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "opq-osc/botoy",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 737,
+  "stargazerCount": 69,
+  "pushedAt": "2024-08-12T12:12:47Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b2b79a5163f78674aa08a55b4d32c16078b06fd0"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "valorem-labs-inc/fasteth",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 69,
+  "stargazerCount": 68,
+  "pushedAt": "2022-09-02T17:12:40Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d773cc8ff5b90617fbac8da65d54a92bb913cf17"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "yashaka/python-web-test",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 505,
+  "stargazerCount": 67,
+  "pushedAt": "2022-09-05T19:25:57Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0630a61ba338195028753954e73218f5219e2c02"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "cbg-ethz/bmi",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1142,
+  "stargazerCount": 64,
+  "pushedAt": "2025-09-16T10:50:07Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "80a97b3365a7f09133e0ea4bf1719c0d518d3386"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "nikhil-ravi/LeetScrape",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5885,
+  "stargazerCount": 62,
+  "pushedAt": "2025-08-21T07:08:18Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "821bedbad4149e3d78da09dd235cfafe3317fb4b"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "argilla-io/adept-augmentations",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 292,
+  "stargazerCount": 60,
+  "pushedAt": "2023-05-11T07:16:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a2a638a08a4828eebf839109fafb8a8f6b9bbe85"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "allenai/scruples",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1112,
+  "stargazerCount": 59,
+  "pushedAt": "2024-09-26T18:43:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c79697e97d24f5b43b5ff030a9b16011a32e4a5f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "xuyuan23/operateGPT",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 17836,
+  "stargazerCount": 58,
+  "pushedAt": "2023-11-03T04:04:03Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c43c2ad28bbd2f9ce766c2ad61a61037dc485ded"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "adamghill/fediview",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5487,
+  "stargazerCount": 57,
+  "pushedAt": "2025-02-23T14:32:21Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6fd16bf33cce57e4787fb541939ae7fccbd94d39"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ultrasev/llmproxy-vercel",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 322,
+  "stargazerCount": 57,
+  "pushedAt": "2024-10-30T13:15:01Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "33725d98111811ed739046c2f8edbba2c18b39f8"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "aberrier/kurby",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2646,
+  "stargazerCount": 56,
+  "pushedAt": "2023-06-09T20:56:50Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-2-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b973a0d982acabbf105c48c1226617151b31b679"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "fmw666/fastapi-builder",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 318,
+  "stargazerCount": 53,
+  "pushedAt": "2026-02-02T05:55:32Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b55ba049821fd3032d235537e3f32915b8962f01"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "nymous/pydantic-vault",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 143,
+  "stargazerCount": 53,
+  "pushedAt": "2023-11-19T14:19:35Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7137cea456d791baf84a9f0f134c593b0afc4ff3"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "MICS-Lab/thunder",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 10364,
+  "stargazerCount": 50,
+  "pushedAt": "2026-12-02T17:31:57Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "CC-BY-4.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "70b35ed490f2151f00904afa1c8a9fbc1393817e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "fishmingyu/OrcaLoca",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 6921,
+  "stargazerCount": 47,
+  "pushedAt": "2026-08-31T19:14:41Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cbaf265f87c3b046c658727ca1c6601a985f8443"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "yanyongyu/JceStruct",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 141,
+  "stargazerCount": 46,
+  "pushedAt": "2021-12-08T07:05:30Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3d17829db56f2b5f3f96b4a5d01d2a9b67759f51"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "yagays/fastapi-ml-template",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 24,
+  "stargazerCount": 44,
+  "pushedAt": "2024-05-09T11:07:17Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e8f8191212e6dddd38076857283d47d05650b976"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Kamilcuk/nomad-tools",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1587,
+  "stargazerCount": 43,
+  "pushedAt": "2026-11-14T20:08:58Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c707f5eabd3d696b94f6d895e5db0f0ddead0b65"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "dan-fritchman/Netlist",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 312,
+  "stargazerCount": 43,
+  "pushedAt": "2022-12-10T01:22:06Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "56790e83efd50725f8648f1afa3e3634d49e022d"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "autolearnai/mcp",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 7118,
+  "stargazerCount": 42,
+  "pushedAt": "2025-12-16T01:02:31Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "344217fbbd655b6f2b00663e9ae623cea56ed2d6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "cidetec-energy-storage/cideMOD",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 6029,
+  "stargazerCount": 40,
+  "pushedAt": "2024-06-19T08:01:33Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f3a834403d9b110c2c75ba69f0f42b8f6e6b8aaf"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Zen-Reportz/zen_knit",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 11279,
+  "stargazerCount": 37,
+  "pushedAt": "2022-04-30T17:22:23Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "104c2693d2cc61520657131da769f5d59d2df8e9"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "2e0byo/YADC",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 4830,
+  "stargazerCount": 35,
+  "pushedAt": "2022-08-31T11:08:07Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "043a31b9d55774117efd81c6a3c31648ae2ee2b8"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "mjwestcott/fennel",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 156,
+  "stargazerCount": 35,
+  "pushedAt": "2022-12-08T10:54:38Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f196ca8c43a1c6e319b413627d9771b957638e01"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Django-Simple-API/django-simple-api",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1412,
+  "stargazerCount": 32,
+  "pushedAt": "2023-07-20T13:21:05Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9dd203b0899dbe3f736866702858c6e4a017a7e8"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "vangheem/opencoverage",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5491,
+  "stargazerCount": 32,
+  "pushedAt": "2021-03-21T22:38:41Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7a2c2e292f0670c592106eeee9c0d6de49f10620"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "conda-incubator/conda-project",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 356,
+  "stargazerCount": 31,
+  "pushedAt": "2026-11-16T22:27:51Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "BSD-3-Clause"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fbbbc7ade8354a41f2152e269fd720c39ae73109"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "reedylab/transcodarr",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 7345,
+  "stargazerCount": 31,
+  "pushedAt": "2026-07-25T03:53:17Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "78f9dd0d249ba7380253d146d9128c17c33733ff"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "grafana-toolbox/grafana-import",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 94,
+  "stargazerCount": 27,
+  "pushedAt": "2026-08-18T16:16:34Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "44e2b3244f2946540c68c8e12656248c403c81ad"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "DiagnosticRobotics/argo-workflow-tools",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 319,
+  "stargazerCount": 24,
+  "pushedAt": "2024-10-14T12:20:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f5a13f36882a879eddca5d6b51673640b949fcd6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "tlouarn/pyopenfigi",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 82,
+  "stargazerCount": 24,
+  "pushedAt": "2026-05-17T15:43:00Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d69f997a07dc168b54f83311fde4f14ff045445e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "sennder/python-client-generator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 96,
+  "stargazerCount": 23,
+  "pushedAt": "2025-06-05T11:52:08Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "39d02dd07d20f9d6408b237f0dcf9466dd1f1f0a"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "rushizirpe/open-llm-server",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 58,
+  "stargazerCount": 22,
+  "pushedAt": "2024-09-04T04:14:47Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cd0940b1a25c8c41d51ee0d0843af414d292d429"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "data61/blocklib",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1180,
+  "stargazerCount": 21,
+  "pushedAt": "2023-10-02T23:58:07Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "edfd26fbef398b48f464f68453b815ea442a5cdd"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "vintasoftware/aurorae",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3531,
+  "stargazerCount": 21,
+  "pushedAt": "2022-07-01T17:44:40Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "fe04774854783bef9b6b4c9d01b557fbd0d5e727"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "getindata/data-pipelines-cli",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2227,
+  "stargazerCount": 21,
+  "pushedAt": "2025-11-12T15:15:58Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "effcbd5cf3486a70c73825e9a788fd5a8440cac4"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Podcastindex-org/podping-hivewriter",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 875,
+  "stargazerCount": 18,
+  "pushedAt": "2026-02-25T21:20:43Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8314e9185a94ae8df4b9d18d784eef6aa0046f95"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "LlmKira/LLMBot",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2870,
+  "stargazerCount": 17,
+  "pushedAt": "2023-10-17T09:32:48Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "063f94b56cd5f6b62d5d583e1dc52a41f8ca8f04"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "alvarobartt/opentrain",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 628,
+  "stargazerCount": 17,
+  "pushedAt": "2023-05-01T09:15:03Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "18bc6a8d808c94a40b59d95c08a546db66142930"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "jasujm/hrefs",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 232,
+  "stargazerCount": 16,
+  "pushedAt": "2025-02-05T19:03:50Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b1153d5c598f366185ae16db5353a005c562d63d"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ArtificialZeng/transformers-Explained",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 13463,
+  "stargazerCount": 16,
+  "pushedAt": "2023-09-25T15:25:04Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "32296f6e5bd7c15c8cd1b20b9c2902afb9e90d36"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "sodadata/prefect-soda-core",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1280,
+  "stargazerCount": 15,
+  "pushedAt": "2026-09-30T22:02:53Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "16200bb31a16c3e86d423ed5daac463248ee1654"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "imjoy-team/imjoy-elfinder",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 9879,
+  "stargazerCount": 15,
+  "pushedAt": "2024-02-06T09:23:13Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "26bc9b65eccbbf7e4e60e7ee608b2589cdb7e8a1"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Nootka-io/wee-benchmarking-tool",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 8179,
+  "stargazerCount": 13,
+  "pushedAt": "2023-11-08T00:43:00Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "cb916c029487acf0c0025cffb3a2138085a59686"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "limx0/prefect-lakefs",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1778,
+  "stargazerCount": 12,
+  "pushedAt": "2024-06-25T00:17:33Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "99d7baaab16d0b185ed6438d6e4d46c28838deec"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "patnicolas/chatgpt-patterns",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 345,
+  "stargazerCount": 12,
+  "pushedAt": "2023-07-12T00:56:09Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "60caca09059f060c8783d03a3b9d02d6be459dc1"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "uScheduleMe/uoapi",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 5793,
+  "stargazerCount": 12,
+  "pushedAt": "2023-09-11T02:21:02Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "LGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b0734570cad0ab9b52a69154dc677a095673dd27"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "OCHA-DAP/ocha-anticipy",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 414,
+  "stargazerCount": 11,
+  "pushedAt": "2023-08-24T21:50:41Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c9e49cb290ee794807cdce4ed8bb6576b7c74817"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "horietakehiro/cfn-docgen",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1824,
+  "stargazerCount": 11,
+  "pushedAt": "2023-12-17T06:51:32Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a79bb3114192ec1d5010fb7fc7d052a25daa1ee4"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "pyzenhub/pyzenhub",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 108,
+  "stargazerCount": 11,
+  "pushedAt": "2023-07-13T16:44:01Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "d73fd45cf2dd436363a166ec5b6ae5a7abc1abd6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "cloudblue/connect-extension-runner",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1287,
+  "stargazerCount": 10,
+  "pushedAt": "2026-12-04T15:11:00Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "28a26ee18a3afa7d3eba5707756d487f80379511"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "WhiteApfel/tochka_api",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 76,
+  "stargazerCount": 9,
+  "pushedAt": "2023-06-09T18:36:25Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MPL-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8e08a90c924cd8a7a8ac620b6b661a59b4b055b0"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "focused-dot-io/ai-custom-chatbot-data-pipeline",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 351,
+  "stargazerCount": 9,
+  "pushedAt": "2023-11-06T15:16:04Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4ab79e8491fe255d369f51a996c4cd3269aa6dd6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "thismlguy/code-genie",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 607,
+  "stargazerCount": 9,
+  "pushedAt": "2023-05-14T06:10:20Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "58f789ce7dbacc0159ab7ca87d59d894f65456f8"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "BPL-Development-Team/poe-client",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 196,
+  "stargazerCount": 8,
+  "pushedAt": "2024-09-21T10:27:19Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3b31b0dbed753dac9ef79844eb103b57b5cf865e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "AshishKumar4/Orion",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 105,
+  "stargazerCount": 8,
+  "pushedAt": "2025-02-17T18:10:52Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "398315d104fe53b79fdf6abc1f769abc153b0a18"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "NiklasTiede/fastapi-timescaledb-demo",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 28,
+  "stargazerCount": 8,
+  "pushedAt": "2024-04-12T02:39:18Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e3b3ba30b8d23d3a81e98715d2732ff8fa2714db"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "vivekkeshore/flask-dantic",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 75,
+  "stargazerCount": 8,
+  "pushedAt": "2023-07-04T04:25:32Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "35c6a27b59b2c5b8e62584ddfde025adb00e2de1"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "alexmojaki/dryenv",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 25,
+  "stargazerCount": 6,
+  "pushedAt": "2023-08-05T12:14:20Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a781c8910b2fa40e9420fea5394eeba4dda22560"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/zookeeper-k8s-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1140,
+  "stargazerCount": 6,
+  "pushedAt": "2026-10-27T14:56:15Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "b26927942784d419557cbf0fead13a85fd2768b6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/superset-k8s-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 2667,
+  "stargazerCount": 6,
+  "pushedAt": "2026-12-04T15:03:15Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5bbb741df2a6b9478f2c6de3a57316e5c916987b"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "gsel9/dgufs",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 87,
+  "stargazerCount": 6,
+  "pushedAt": "2026-04-03T10:36:47Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e249873705e6ab88cea27130979ea9fce44ede26"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "kyegomez/TheGrid",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3106,
+  "stargazerCount": 6,
+  "pushedAt": "2023-08-03T21:01:32Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4f9f8bdff54a4272b9e97ead3347c911b5c66391"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/zookeeper-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1231,
+  "stargazerCount": 5,
+  "pushedAt": "2026-07-17T09:38:04Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9804990f2adfca142ddc777dfcd42fd714868b5e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "isosuite/releso",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 4338,
+  "stargazerCount": 5,
+  "pushedAt": "2026-12-01T21:47:38Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "c307262a8f02e10909826fb3a4fab0f54364ea6a"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/trino-k8s-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1500,
+  "stargazerCount": 5,
+  "pushedAt": "2026-12-04T10:15:51Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "6180912e7de52c9300a5daa7cf4ee0a66606d52e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "jenna-aspecta/OliveOlive",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 210,
+  "stargazerCount": 5,
+  "pushedAt": "2024-07-23T02:29:55Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "171a8abf820f077a9949922ba7162f2da146bd4d"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "python-discord/code-jam-management",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1143,
+  "stargazerCount": 5,
+  "pushedAt": "2024-07-15T18:01:31Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1ef0fec54c3912d2c6a959337c1ddb11305af507"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/ranger-k8s-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 929,
+  "stargazerCount": 4,
+  "pushedAt": "2026-11-26T13:53:36Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "47425e8cdec5b858006d0542b9010a34f7786166"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ooi-data/ooi-harvester",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 220,
+  "stargazerCount": 4,
+  "pushedAt": "2023-08-07T19:56:51Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f4d4e467624006ea315bc823595e7951de368d1f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ritesh-ui/RepoInspect",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1950,
+  "stargazerCount": 4,
+  "pushedAt": "2026-07-19T05:16:46Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "AGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "4f39475eed6cffa541c4dffed6fc0de3f1c32faf"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ArtificialZeng/tranformers-expalined",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 13986,
+  "stargazerCount": 3,
+  "pushedAt": "2023-07-12T07:51:57Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "93d19dc357ec6c57aa79f081fa0c2218c5b8bbc2"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Ujjwal-Bajpayee/llm-output-guard",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 737,
+  "stargazerCount": 3,
+  "pushedAt": "2026-05-07T15:42:30Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "07227336ad984047f9979cc20bd986b7ce3e8e58"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "id-is/ReProv-API",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 4001,
+  "stargazerCount": 3,
+  "pushedAt": "2026-07-02T18:01:39Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "3b1a3f50d0b81e3823bdcb393ba18db590269248"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "klindsay28/esm_catalog_utils",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 320,
+  "stargazerCount": 3,
+  "pushedAt": "2024-04-01T19:32:49Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a78a9b2f7ed1a5170a3ac10d1e1cd0a4128c2db1"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "remydecoupes/GeoNLPlify",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 153,
+  "stargazerCount": 3,
+  "pushedAt": "2024-04-29T19:30:52Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "027579d87e580367a6ad649b46a4805a6c94c003"
+   }
+  },
+  "tests": null,
+  "test": {
+   "__typename": "Tree"
+  }
+ },
+ {
+  "nameWithOwner": "blankbydefault/Loomquill",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 9609,
+  "stargazerCount": 2,
+  "pushedAt": "2026-11-27T13:35:10Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f66b86079744c071ea77a9c13d7b7be7c943ac3e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/identity-platform-admin-ui-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 952,
+  "stargazerCount": 2,
+  "pushedAt": "2026-12-04T07:58:30Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "2650c37a309359f2a070a0dd0903fe82d6251688"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "kevinconka/nextcv",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1287,
+  "stargazerCount": 2,
+  "pushedAt": "2026-06-22T02:43:39Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e928d6beb416c549095a30d80b86cb3bc3c09f61"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "lrdcxdes/aiodanbooru",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 33,
+  "stargazerCount": 2,
+  "pushedAt": "2023-07-10T17:38:43Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "950dbe8904193b85a78fec95203d72aea630caba"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "ChenDelong1999/contrastor-value-embedding",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3589,
+  "stargazerCount": 2,
+  "pushedAt": "2024-07-09T15:04:08Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "5e8b8aaf37ca19aeda0024b1e52f316eca535bcd"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "aydanmoussa74-a11y/Mnemosyne-Protocol",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 82,
+  "stargazerCount": 2,
+  "pushedAt": "2026-10-18T14:10:00Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "373455f64c9bd6e51ae20c379ff304f263d5026f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "cresting1222/DevOps-ChatBot",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1912,
+  "stargazerCount": 2,
+  "pushedAt": "2023-09-12T07:59:19Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "0ec63a4c058717fa9d966f76daafe915b62f424b"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "crockeo/chaos",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 81,
+  "stargazerCount": 2,
+  "pushedAt": "2022-11-27T21:13:40Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "546879c780e49a5f2a8749e5049442ec1d6a1cf6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Bolliboinapavansai/vmware-exit-intelligence-agent",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 28,
+  "stargazerCount": 1,
+  "pushedAt": "2026-02-04T22:06:55Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "258c1b5cb5a25980ecb23ed4bf6c33e2bd776d8c"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "MAAP-Project/biomass-dashboard-api",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 3541,
+  "stargazerCount": 1,
+  "pushedAt": "2026-06-08T18:25:47Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f5cad6e9e05269c38b3df819884ad945df739b1f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "MyrikLD/photon_observer",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 17,
+  "stargazerCount": 1,
+  "pushedAt": "2023-06-27T17:06:07Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "f2cf159907030851c11c07d78ec9496d305dc1c0"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "TyMill/EdgeFL",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 97,
+  "stargazerCount": 1,
+  "pushedAt": "2026-02-17T12:31:50Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "9177b4427b663781fd8125a93eb7cabbc15b5c6e"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "aleph-im/aleph-nodestatus",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1483,
+  "stargazerCount": 1,
+  "pushedAt": "2026-11-24T09:54:03Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "24d69de6976caec209478049fbe3246c21bccf20"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "canonical/hive-metastore-k8s-operator",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 573,
+  "stargazerCount": 1,
+  "pushedAt": "2026-05-19T21:30:19Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "127daa0912331ad2b8567a664d5cf40fe7d102b3"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "simphony/simphony-catalytic",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1767,
+  "stargazerCount": 1,
+  "pushedAt": "2023-09-28T14:44:48Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "7efa894f01926b21a435581c7f92588166edbf07"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "yannyhl/ThomasAI",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 399,
+  "stargazerCount": 0,
+  "pushedAt": "2025-02-28T06:10:41Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e90672994ddf51bd838d638f671e17297273d911"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Graylog2/graylog-sdm",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 914,
+  "stargazerCount": 0,
+  "pushedAt": "2026-12-04T00:36:31Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "e932404c6575d003cac405a78afb8cbca20388e6"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "MrE-Fog/craft-store",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 243,
+  "stargazerCount": 0,
+  "pushedAt": "2023-08-15T07:54:07Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "LGPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "685b8e6b701b6a6890011df5cd2ad585dd9cd369"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Ritosa2333/nonebot-plugin-attack",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 181,
+  "stargazerCount": 0,
+  "pushedAt": "2026-07-20T15:59:54Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "1461cb8357c5169013ea9296f52bd6a11b75c8bb"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "Tusharkapoor-oop/Nividia-X-Nebius-",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 365,
+  "stargazerCount": 0,
+  "pushedAt": "2026-10-29T07:39:28Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a753fbd312757cd64dbfd360b3f6e7808895c957"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "djbios/http-backuper",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 15,
+  "stargazerCount": 0,
+  "pushedAt": "2026-01-17T21:20:16Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "a8e9690ff4dc6727b2c312eba1aaace60cb65d53"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "kpapap/cube-builder",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 1082,
+  "stargazerCount": 0,
+  "pushedAt": "2023-10-11T11:21:11Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "ff5daf913a89999c898ccf9348281dbc9aa6daf1"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "phdye/claude-cygwin",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 143,
+  "stargazerCount": 0,
+  "pushedAt": "2025-08-21T07:19:56Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "658c8e105cf51c8f890636e2f49d19f3d425ef5f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "shenw8023/transformers_learn",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 16360,
+  "stargazerCount": 0,
+  "pushedAt": "2025-01-15T15:43:03Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "66f8493c6311b827770d8dae2e469372e1051725"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "tangyoubaocs/visualchat_transformers",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 14401,
+  "stargazerCount": 0,
+  "pushedAt": "2023-11-16T11:39:09Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "Apache-2.0"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "05279096f260e98b4b063403ff0535e522072906"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ },
+ {
+  "nameWithOwner": "zveasy/bankers-bank",
+  "isArchived": false,
+  "isFork": false,
+  "diskUsage": 662,
+  "stargazerCount": 0,
+  "pushedAt": "2026-03-14T14:18:27Z",
+  "primaryLanguage": {
+   "name": "Python"
+  },
+  "licenseInfo": {
+   "spdxId": "MIT"
+  },
+  "defaultBranchRef": {
+   "target": {
+    "oid": "8332c92de2579f7356b9f964a604b342b914d02f"
+   }
+  },
+  "tests": {
+   "__typename": "Tree"
+  },
+  "test": null
+ }
+]
