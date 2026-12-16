@@ -38,6 +38,7 @@ class Grade:
     files_changed: int = 0
     lines_added: int = 0
     lines_removed: int = 0
+    dev_failed: bool = False  # the development packages did not install
     note: str = ""
 
     def as_dict(self) -> dict:
@@ -50,10 +51,19 @@ def make_patch(repo: Path, created: list[str] | None = None) -> str:
     """The workspace's changes to tracked files, plus any files it created."""
     if created:
         subprocess.run(["git", "-C", str(repo), "add", "-N", "--", *created], check=True)
-    return subprocess.run(
-        ["git", "-C", str(repo), "diff", "--binary"],
-        capture_output=True, text=True, encoding="utf-8", errors="replace", check=True,
-    ).stdout  # fmt: skip
+    out = subprocess.run(
+        ["git", "-C", str(repo), "diff", "--binary"], capture_output=True, check=True
+    ).stdout
+    return out.decode("utf-8", "surrogateescape")
+
+
+def write_patch(path: Path, patch: str) -> None:
+    """Byte for byte: text mode on Windows would rewrite the line endings."""
+    path.write_bytes(patch.encode("utf-8", "surrogateescape"))
+
+
+def read_patch(path: Path) -> str:
+    return path.read_bytes().decode("utf-8", "surrogateescape")
 
 
 def patch_stats(repo_like: Path, patch: str) -> dict:
@@ -82,16 +92,19 @@ def grade(name: str, commit: str, patch: str, baseline: set[str], root: Path, en
     if patch.strip():
         p = subprocess.run(
             ["git", "-C", str(repo), "apply", "--whitespace=nowarn", "-"],
-            input=patch, capture_output=True, text=True, encoding="utf-8",
+            input=patch.encode("utf-8", "surrogateescape"), capture_output=True,
         )  # fmt: skip
         if p.returncode != 0:
-            g.note = f"patch does not apply: {p.stderr[-500:]}"
+            g.note = f"patch does not apply: {p.stderr.decode('utf-8', 'replace')[-500:]}"
             return g
     slug = name.replace("/", "__")
-    ok, version, log = sandbox.install(repo, slug, env, "pydantic>=2")
+    ok, version, log, timed_out = sandbox.install(repo, slug, env, "pydantic>=2")
+    if timed_out:  # a slow network or a sleeping computer; a second timeout counts
+        ok, version, log, timed_out = sandbox.install(repo, slug, env, "pydantic>=2")
     g.installed, g.pydantic = ok, version
+    g.dev_failed = sandbox.DEV_FAILED in log
     if not ok:
-        g.note = "install failed: " + log[-800:]
+        g.note = ("install timed out twice: " if timed_out else "install failed: ") + log[-800:]
         return g
     run = sandbox.run_tests(repo, slug, env)
     g.failing = sorted(baseline - run.passed)

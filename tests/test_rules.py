@@ -145,3 +145,61 @@ def test_poetry_spec(spec, pip):
     from upshift.sandbox import poetry_spec
 
     assert poetry_spec(spec) == pip
+
+
+def test_patch_round_trips_byte_for_byte(tmp_path):
+    from upshift.grade import read_patch, write_patch
+
+    patch = "-a\n+b\r\n+caf\udce9\n"  # LF, CRLF and a byte that is not UTF-8
+    write_patch(tmp_path / "p.patch", patch)
+    assert (tmp_path / "p.patch").read_bytes() == b"-a\n+b\r\n+caf\xe9\n"
+    assert read_patch(tmp_path / "p.patch") == patch
+
+
+def test_docker_failure_is_not_a_repository_failure(tmp_path, monkeypatch):
+    from upshift import sandbox
+
+    ws = make_repo(tmp_path)
+
+    def down(*a, **k):
+        raise sandbox.InfraError("docker daemon is not running")
+
+    monkeypatch.setattr(sandbox, "install", down)
+    with pytest.raises(sandbox.InfraError):
+        ws.run_tests()
+    assert ws.infra_error
+
+
+def test_dev_tool_versions_are_honoured_only_when_the_upgrade_changed_them(tmp_path):
+    import subprocess
+
+    from upshift.sandbox import extras_and_groups
+
+    def write(httpx: str) -> None:
+        (tmp_path / "pyproject.toml").write_text(
+            '[tool.poetry]\nname = "x"\n[tool.poetry.dev-dependencies]\n'
+            f'pytest = "==6.1.2"\n{httpx}'
+        )
+
+    git = ["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t@example.com"]
+    write("")
+    for args in (["init", "-q"], ["add", "-A"], ["commit", "-q", "-m", "x"]):
+        subprocess.run([*git, *args], check=True, capture_output=True)
+    assert extras_and_groups(tmp_path)[1] == ["pytest"]
+    write('httpx = "<0.28"\n')
+    assert extras_and_groups(tmp_path)[1] == ["pytest", "httpx<0.28"]
+
+
+@pytest.mark.parametrize(
+    "stderr",
+    [
+        "Error response from daemon: Docker Desktop is unable to start",
+        "request returned 500 for http://%2F%2F.%2Fpipe%2FdockerDesktopLinuxEngine/v1.56",
+        "Cannot connect to the Docker daemon",
+    ],
+)
+def test_docker_failures_are_not_test_failures(stderr):
+    from upshift.sandbox import DOCKER_DOWN
+
+    assert DOCKER_DOWN.search(stderr)
+    assert not DOCKER_DOWN.search("ERROR: No matching distribution found for foo==1.0")

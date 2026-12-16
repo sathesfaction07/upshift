@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from upshift import codemod, sandbox, scan  # noqa: E402
-from upshift.grade import grade, make_patch  # noqa: E402
+from upshift.grade import grade, make_patch, write_patch  # noqa: E402
 from upshift.workspace import Workspace  # noqa: E402
 
 RUNS = ROOT / "runs"
@@ -38,7 +38,10 @@ NUDGE = (
     "Continue the upgrade: run the tests, fix what fails, and call finish when the tests pass "
     "or a person must decide."
 )
-QUOTA = ("RESOURCE_EXHAUSTED", "PerDay", "per day")
+DAILY = "PerDay"  # in the quota id of a 429 that lasts until the daily reset
+TRANSIENT = ("RESOURCE_EXHAUSTED", "429", "503", "UNAVAILABLE", "overloaded", "ReadError",
+             "ConnectError", "RemoteProtocolError", "getaddrinfo")  # fmt: skip
+MAX_TRANSIENT = 8
 
 
 def slug(name: str) -> str:
@@ -70,8 +73,9 @@ async def run_agent(model: str, ws: Workspace, budget: int, transcript: Path) ->
     session = await sessions.create_session(app_name="upshift", user_id="upshift")
     error = ""
     with transcript.open("w", encoding="utf-8") as log:
-        for turn in range(4):
-            text = "Upgrade this repository to Pydantic 2." if turn == 0 else NUDGE
+        nudges, waits = 0, 0
+        text = "Upgrade this repository to Pydantic 2."
+        while nudges < 4:
             try:
                 async for event in runner.run_async(
                     user_id="upshift",
@@ -88,11 +92,24 @@ async def run_agent(model: str, ws: Workspace, budget: int, transcript: Path) ->
                             log.write(json.dumps({"result": resp[:4000]}) + "\n")
                         elif part.text and not part.thought:
                             log.write(json.dumps({"said": part.text[:2000]}) + "\n")
-            except Exception as e:  # an outage ends the attempt; quota ends the whole run
-                error = f"{type(e).__name__}: {str(e)[:300]}"
-                break
+                nudges += 1
+            except Exception as e:
+                full = f"{type(e).__name__}: {e}"
+                error = full[:600]
+                if DAILY in full:  # ends the whole run; it resumes after the reset
+                    error = "daily quota: " + error
+                    break
+                if not any(x in full for x in TRANSIENT) or waits >= MAX_TRANSIENT:
+                    break
+                # A per-minute limit (requests or input tokens) or an overloaded model: wait,
+                # then continue the same conversation.
+                waits += 1
+                log.write(json.dumps({"waited": 70, "after": full[:300]}) + "\n")
+                await asyncio.sleep(70)
+                error = ""
             if ws.finished:
                 break
+            text = NUDGE
     await runner.close()
     return {"model_calls": pacer.calls, "error": error}
 
@@ -110,7 +127,7 @@ def upgrade(c: dict, model: str, budget: int, use_agent: bool) -> dict:
     cm = codemod.run(repo)
     rec["codemod"] = {k: v for k, v in cm.items() if k != "log"}
     patch = make_patch(repo)
-    (RUNS / "patches" / f"{slug(name)}.codemod.patch").write_text(patch, "utf-8")
+    write_patch(RUNS / "patches" / f"{slug(name)}.codemod.patch", patch)
     g = grade(name, commit, patch, baseline, WORK / "grade", "grade")
     rec["codemod_grade"] = g.as_dict()
     if g.success or not use_agent:
@@ -126,8 +143,10 @@ def upgrade(c: dict, model: str, budget: int, use_agent: bool) -> dict:
         seconds=round(time.time() - started), test_runs=ws.test_runs, edits=ws.edits,
         finished=ws.finished, refused=dict(ws.refused),
     )  # fmt: skip
+    if ws.infra_error:
+        raise sandbox.InfraError(ws.infra_error)
     patch = make_patch(repo, ws.created)
-    (RUNS / "patches" / f"{slug(name)}.agent.patch").write_text(patch, "utf-8")
+    write_patch(RUNS / "patches" / f"{slug(name)}.agent.patch", patch)
     g = grade(name, commit, patch, baseline, WORK / "grade", "grade")
     rec["agent_grade"] = g.as_dict()
     rec["result"] = "agent" if g.success else "needs_human"
@@ -160,9 +179,17 @@ def main() -> int:
     todo = todo[: args.limit]
     print(f"{len(todo)} to upgrade ({len(done)} already in {out.name})", flush=True)
     for c in todo:
-        rec = upgrade(c, args.model, args.budget, not args.no_agent)
+        try:
+            rec = upgrade(c, args.model, args.budget, not args.no_agent)
+        except sandbox.InfraError as e:
+            print(f"{c['name']}: stopped, Docker failed ({e}); run again to resume", flush=True)
+            return 4
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+            # Not recorded, so the next run tries this repository again.
+            print(f"{c['name']}: skipped for now ({e})", flush=True)
+            continue
         err = (rec.get("agent") or {}).get("error", "")
-        if any(q in err for q in QUOTA) and "PerMinute" not in err:
+        if err.startswith("daily quota"):
             print(f"{c['name']}: stopped on the daily quota; run again after it resets")
             return 3
         with out.open("a", encoding="utf-8") as fh:

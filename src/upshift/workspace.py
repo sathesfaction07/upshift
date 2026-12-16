@@ -57,6 +57,7 @@ class Workspace:
     finished: dict | None = None
     last_failing: set[str] = field(default_factory=set)
     created: list[str] = field(default_factory=list)
+    infra_error: str = ""
 
     # paths
 
@@ -165,13 +166,20 @@ class Workspace:
         current = self.dependency_hash()
         if current == self.installed_hash and self.install_ok:
             return None
-        ok, version, log = sandbox.install(self.repo, self.slug, self.env, "pydantic>=2")
+        ok, version, log, _ = sandbox.install(self.repo, self.slug, self.env, "pydantic>=2")
         self.installed_hash, self.install_ok, self.pydantic = current, ok, version
         if ok:
             return None
         return {"installed": False, "install_error": log[-2500:]}
 
     def run_tests(self) -> dict:
+        try:
+            return self._run_tests()
+        except sandbox.InfraError as e:
+            self.infra_error = str(e)  # voids the attempt: the agent must not be judged on it
+            raise
+
+    def _run_tests(self) -> dict:
         self.test_runs += 1
         failed_install = self.ensure_installed()
         if failed_install:
@@ -189,6 +197,13 @@ class Workspace:
             result["pytest_output"] = run.output[-3000:]
             return result
         result["failure_groups"] = group_failures(failing, run.messages)
+        # Errors in tests that did not pass before are not the target, but a collection error
+        # (an import that fails) is reported under the module's id and hides every test in it.
+        hidden = sorted(
+            t for t, o in run.outcomes.items() if o == "error" and t not in self.baseline
+        )
+        if hidden:
+            result["collection_errors"] = group_failures(hidden, run.messages)
         return result
 
     def finish(self, status: str, reason: str = "", summary: str = "") -> dict:

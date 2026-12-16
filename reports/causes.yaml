@@ -1,0 +1,13 @@
+# Why each repository was not upgraded, read from its test output and patch by a person (with an
+# AI assistant), not taken from the agent. `said` is what the agent gave as its reason.
+basnijholt/home-assistant-streamdeck-yaml: {cause: budget, said: "", why: "Still importing removed names after 40 model calls; it ran the tests once"}
+tlouarn/pyopenfigi: {cause: budget, said: "", why: "`__root__` models not all converted after 40 model calls; it ran the tests once"}
+Django-Simple-API/django-simple-api: {cause: budget, said: "", why: "Uses Pydantic's private helpers; 40 model calls, and it ran the tests once"}
+yanyongyu/JceStruct: {cause: gave_up, said: test_code, why: "The library extends Pydantic v1's own metaclass and needs a redesign. The tests are not the obstacle"}
+ourzora/offchain: {cause: agent_mistake, said: test_code, why: "It loosened a text field to `Any`, so numbers are no longer turned into text. Restoring the type with `coerce_numbers_to_str` gives 78 of 79; the last test depends on timing"}
+alexmojaki/dryenv: {cause: agent_mistake, said: test_code, why: "Its version stopped reading environment variables. Some tests also read `Config`, which the library could still offer"}
+nymous/pydantic-vault: {cause: tests_use_v1, said: test_code, why: "The tests import `BaseSettings` from pydantic, which v2 refuses"}
+data61/blocklib: {cause: tests_use_v1, said: test_code, why: "One test calls `.json(indent=2)`, which v2 refuses. 39 of 40 pass"}
+MyrikLD/photon_observer: {cause: tests_use_v1, said: test_code, why: "One test compares a model with a dict, which is never equal in v2. 21 of 22 pass"}
+bdd100k/bdd100k: {cause: dependency, said: test_code, why: "The tests fail inside `scalabel`, a dependency that does not work with v2"}
+limx0/prefect-lakefs: {cause: dependency, said: test_code, why: "Prefect 3 removed what the tests use, and Prefect 2 does not accept this package's v2 models"}

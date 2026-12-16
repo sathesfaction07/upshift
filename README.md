@@ -1,0 +1,82 @@
+# Upshift
+
+An agent that upgrades real Python repositories from Pydantic v1 to v2. An upgrade counts only
+if every test that passed before still passes afterwards, in a clean copy, with no test changed.
+
+**Result: 11 of 22 repositories upgraded.** The agent did 10, and the Pydantic team's own
+rewriting tool (bump-pydantic, the "codemod") did 1 without help. With 22 repositories the
+true rate could plausibly be anywhere from about 30% to 70%.
+
+[All results](reports/results.md) · [Engagement readout](ENGAGEMENT.md)
+
+## How the 22 were chosen
+
+| | Repositories |
+|:--|--:|
+| Public repositories using Pydantic v1, found by search | 141 |
+| Nothing to migrate, or nothing testable, on a first scan | -22 |
+| Could not be installed with v1 on Python 3.11 | -45 |
+| No usable passing tests with v1 | -45 |
+| **Can be graded** | **29** |
+| Already pass once the version limit is raised | -7 |
+| **Really break, and were given to the codemod and the agent** | **22** |
+
+So 11 of 22 is the rate on repositories that have working tests and actually break. Counting the
+7 easy ones would give 18 of 29, which flatters the agent.
+
+## What it is good and bad at
+
+- **It beat the codemod clearly.** Alone, the codemod left 1 of the 22 passing.
+- **Its reasons cannot be trusted.** It handed 8 of the 11 failures back with "the tests need
+  changing". That was true of 3. In two it had made a mistake itself: in `offchain`, restoring one
+  line it had loosened takes the result from 72 of 79 to 78.
+- **It reads too long and tests too little.** The three that ran out of model calls had each run
+  the tests once.
+
+## How it works
+
+1. `scripts/screen.py` installs each repository with Pydantic v1 and records which tests pass.
+2. The version limit is raised and the codemod runs.
+3. The agent (Google ADK, `gemini-3.5-flash-lite`) gets 40 model calls. What it knows is in
+   [`skills/`](skills), in the open SKILL.md format; it loads a skill when it needs one.
+4. Its tools enforce the rules in code: tests are read-only, `pydantic.v1` and limits below
+   version 2 are refused, and it cannot say "done" while a test fails.
+5. `scripts/regrade.py` applies the final patch to a fresh clone in a new container without a
+   network, and compares test by test.
+
+Strangers' code runs only in containers. It has network access only while its packages install.
+
+## What went wrong on the way
+
+The grader had more bugs than the agent, and nearly all of them made the agent look worse:
+
+- Windows line endings broke a patch that was right.
+- Version limits on development tools were ignored, so a right answer failed.
+- My fix for that then installed test tools from 2019 that do not run on Python 3.11.
+- A slow install, and later Docker running out of memory, were recorded as failing tests.
+
+After the fixes every final patch was graded again in the same way. **This gave some
+repositories more than one attempt:** 9 that had failed were run again after the first fixes, and
+6 of them a third time. Of those 9, one was upgraded in the end (`fastapi-ml-template`); its first
+attempt tried a version that works, my installer ignored it, and the agent moved on to one that
+does not. The other 9 of the agent's 10
+come from its first attempt.
+
+## Limits
+
+- One model, one migration, and one counted attempt each. Another run would differ a little.
+- Passing tests do not prove that an upgrade is right. A weak test suite lets mistakes through:
+  one of the successes has only 3 tests.
+- No upgrade has been offered to the projects themselves.
+
+## Run it
+
+Needs Docker, and `GOOGLE_API_KEY` for the agent. The free tier is enough, over several days.
+
+```bash
+pip install -e ".[dev,agent]" && pytest
+docker build -t upshift-runner:1 runner
+python scripts/upgrade.py --only jasujm/hrefs --no-agent   # the codemod alone
+python scripts/upgrade.py                                  # resumes where it stopped
+python scripts/regrade.py && python scripts/report.py
+```

@@ -50,7 +50,7 @@ def screen(c: dict) -> dict:
     if not use["source"]:
         return {**rec, "stage": "scan", "error": "no source file imports pydantic"}
 
-    ok, version, log = sandbox.install(repo, slug(name), "v1", "pydantic<2")
+    ok, version, log, _ = sandbox.install(repo, slug(name), "v1", "pydantic<2")
     rec["v1_pydantic"] = version
     if not ok:
         return {**rec, "stage": "install_v1", "error": log[-1500:]}
@@ -66,7 +66,7 @@ def screen(c: dict) -> dict:
     )  # fmt: skip
 
     rec["pins_changed"] = scan.relax_pins(repo)
-    ok, version, log = sandbox.install(repo, slug(name), "v2", "pydantic>=2")
+    ok, version, log, _ = sandbox.install(repo, slug(name), "v2", "pydantic>=2")
     rec["v2_pydantic"] = version
     if not ok:
         rec.update(stage="install_v2", v2_install_error=log[-1500:])

@@ -14,9 +14,6 @@ dependencies = ["pyyaml>=6"]
 dev = ["pytest>=8.0", "ruff>=0.4"]
 agent = ["google-adk>=2.15", "google-genai>=1.30"]
 
-[project.scripts]
-upshift = "upshift.cli:main"
-
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
