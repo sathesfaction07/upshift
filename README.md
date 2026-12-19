@@ -1,5 +1,23 @@
 # Upshift
 
+## In plain words
+
+Programs are built on parts made by other people. When a part is replaced by a new version, every program
+using it has to be changed. A company with 40 such programs may have nobody free to do it.
+
+- **Why it matters:** old parts stop getting security fixes, and the longer the update waits, the harder
+  it gets.
+- **Why the usual fix isn't enough:** the standard tool for this update fixed 1 of 22 real programs.
+- **What this does:** an AI makes the change, with a strict referee. An update only counts if everything
+  that worked before still works, and the AI can't alter the tests.
+- **Result:** 11 of 22 programs updated with no one's help. When the AI gave up, its explanation was
+  often wrong, so a person still needs to look.
+- **Why a forward deployed engineer:** this is closer to ordinary engineering than my other engagements.
+  The FDE part is working out which of one company's programs are safe to hand to an AI, and which
+  aren't.
+
+## For engineers
+
 An agent that upgrades real Python repositories from Pydantic v1 to v2. An upgrade counts only
 if every test that passed before still passes afterwards, in a clean copy, with no test changed.
 
