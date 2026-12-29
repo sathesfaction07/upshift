@@ -16,6 +16,41 @@ using it has to be changed. A company with 40 such programs may have nobody free
   The FDE part is working out which of one company's programs are safe to hand to an AI, and which
   aren't.
 
+## See it work
+
+Three real public programs, updated by the standard tool alone and then by Upshift. An update counts only if every test that passed before still passes.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/demo/demo-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="docs/demo/demo-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo/demo-dark-wide.svg">
+  <img src="docs/demo/demo-light-wide.svg" width="860" alt="Upshift demo: updating real programs to a new version of a part they depend on. The same scenes are written out below.">
+</picture>
+
+<details>
+<summary>Read the demo as text</summary>
+
+**1. A program with 280 tests.** A real program, hashicorp-forge/grove: Update it, and break nothing
+
+- *The standard tool alone:* Rewrites what it recognises. 0 of 280 tests still pass. **✗ Not one test passes any more.**
+- *With Upshift:* Reads the failures, edits, tests again. Took about 5 minutes. 280 of 280 tests still pass. **✓ Updated, with no one’s help.**
+
+**2. Half done isn’t done.** A real program, vangorra/python_withings_api: Update it, and break nothing
+
+- *The standard tool alone:* 15 of 32 tests still pass. **✗ Someone has to finish it by hand.**
+- *With Upshift:* Rewrites two special parts the tool can’t. 32 of 32 tests still pass. **✓ Updated in 74 seconds.**
+
+**3. One it couldn’t do.** A real program, ourzora/offchain: Update it, and break nothing
+
+- *The standard tool alone:* 72 of 79 tests still pass. **✗ Not finished.**
+- *With Upshift:* Gives up and blames the tests. 73 of 79 tests still pass, so it doesn’t count. **✗ Handed to a person. The fault was its own.**
+
+22 real programs: 1 updated (The standard tool alone), 11 updated (With Upshift). It isn’t allowed to change the tests. When it gave up, its reason was often wrong, so a person still needs to look.
+
+These are real results on public programs, from `reports/results.json`. [All 22 are listed here](reports/results.md).
+
+</details>
+
 ## For engineers
 
 An agent that upgrades real Python repositories from Pydantic v1 to v2. An upgrade counts only
