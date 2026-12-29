@@ -31,8 +31,10 @@ def main() -> int:
         by = "agent" if "agent_grade" in r else "codemod"
         base = json.loads((ROOT / "corpus" / "baselines" / f"{slug}.json").read_text("utf-8"))
         patch = read_patch(RUNS / "patches" / f"{slug}.{by}.patch")
-        # Patches written before write_patch existed have CRLF endings added by Windows.
-        patch = patch.replace("\r\n", "\n")
+        # Patches written before write_patch existed have CRLF endings added by Windows, on
+        # every line. In a later patch they belong to the repository's own files.
+        if patch.split("\n", 1)[0].endswith("\r"):
+            patch = patch.replace("\r\n", "\n")
         g = grade(
             r["name"], r["commit"], patch, set(base["passed"]), ROOT / "work" / "regrade", "regrade"
         )

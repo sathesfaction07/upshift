@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "An ADK agent that upgrades real repositories from Pydantic v1 to v2, counted only when the repository's own tests pass."
 requires-python = ">=3.11"
 license = "MIT"
-dependencies = ["pyyaml>=6"]
+dependencies = ["packaging>=23", "pyyaml>=6"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.4"]

@@ -62,6 +62,16 @@ def docker_path(p: Path) -> str:
     return p.resolve().as_posix()
 
 
+def mounts(repo: Path) -> list[str]:
+    """The checkout, writable, with its .git folder read-only.
+
+    Git runs commands named in .git (hooks, filters, a file monitor), and this program uses git
+    on the host. A repository's own install script could have written one there, and it would
+    then have run on the host, outside the container."""
+    src = docker_path(repo)
+    return ["-v", f"{src}:/src", "-v", f"{src}/.git:/src/.git:ro"]
+
+
 def requirement_files(repo: Path) -> list[Path]:
     found = sorted(repo.glob("requirements*.txt")) + sorted(repo.glob("requirements/*.txt"))
     return [f for f in found if not SKIP_REQUIREMENTS.search(f.name)]
@@ -136,9 +146,13 @@ def poetry_spec(spec: object) -> str:
     """A Poetry version constraint as a pip one: ^1.2 -> >=1.2,<2; ~1.2 -> >=1.2,<1.3."""
     if isinstance(spec, dict):
         spec = spec.get("version", "*")
-    s = str(spec).strip()
-    if s in ("", "*"):
+    if isinstance(spec, list):  # one version per Python or platform: let pip choose
         return ""
+    s = str(spec).strip()
+    if s in ("", "*") or "||" in s:  # pip has no "or"; the constraints decide
+        return ""
+    if "," in s:
+        return ",".join(x for part in s.split(",") if (x := poetry_spec(part)))
     if s[0] in "^~":
         nums = [int(x) for x in re.findall(r"\d+", s[1:])[:3]] or [0]
         if s[0] == "^":
@@ -152,6 +166,11 @@ def poetry_spec(spec: object) -> str:
     return s
 
 
+def _extras(spec: object) -> str:
+    names = spec.get("extras") if isinstance(spec, dict) else None
+    return f"[{','.join(names)}]" if names else ""
+
+
 def project_name_and_deps(repo: Path) -> tuple[str, list[str]]:
     """The project's distribution name and its runtime dependencies, from pyproject.toml."""
     try:
@@ -163,7 +182,7 @@ def project_name_and_deps(repo: Path) -> tuple[str, list[str]]:
     if project.get("name"):
         return project["name"], [d for d in project.get("dependencies") or [] if isinstance(d, str)]
     deps = [
-        f"{n}{poetry_spec(v)}"
+        f"{n}{_extras(v)}{poetry_spec(v)}"
         for n, v in (poetry.get("dependencies") or {}).items()
         if n.lower() != "python" and not (isinstance(v, dict) and ("path" in v or "git" in v))
     ]
@@ -240,7 +259,7 @@ def install(repo: Path, slug: str, env: str, pydantic: str) -> tuple[bool, str, 
     code, out, timed_out = _run(
         [
             "docker", "run", "--rm", "--memory", MEMORY,
-            "-v", f"{vol}:/venv", "-v", f"{docker_path(repo)}:/src", "-w", "/src",
+            "-v", f"{vol}:/venv", *mounts(repo), "-w", "/src",
             IMAGE, "sh", "-c", script,
         ],
         INSTALL_TIMEOUT_S + 60,
@@ -266,7 +285,7 @@ def run_tests(repo: Path, slug: str, env: str, args: list[str] | None = None) ->
     code, out, timed_out = _run(
         [
             "docker", "run", "--rm", "--network", "none", "--memory", MEMORY,
-            "-v", f"{volume(slug, env)}:/venv", "-v", f"{docker_path(repo)}:/src", "-w", "/src",
+            "-v", f"{volume(slug, env)}:/venv", *mounts(repo), "-w", "/src",
             "-e", "PYTHONDONTWRITEBYTECODE=1", "-e", "PYTHONPATH=/src/src:/src", IMAGE, *pytest,
         ],
         TEST_TIMEOUT_S + 60,
@@ -275,6 +294,9 @@ def run_tests(repo: Path, slug: str, env: str, args: list[str] | None = None) ->
     if report.exists():
         run.outcomes, run.messages = parse_junit(report.read_text("utf-8", errors="replace"))
     return run
+
+
+WORST = ("skipped", "passed", "failed", "error")
 
 
 def parse_junit(xml: str) -> tuple[dict[str, str], dict[str, str]]:
@@ -293,7 +315,10 @@ def parse_junit(xml: str) -> tuple[dict[str, str], dict[str, str]]:
                     el = found[tag]
                     messages[tid] = ((el.get("message") or "") + "\n" + (el.text or ""))[-3000:]
                 break
-        outcomes[tid] = outcome
+        # One test can be listed twice, such as passed and then an error while cleaning up. The
+        # worst of the two counts.
+        if WORST.index(outcome) >= WORST.index(outcomes.get(tid, "skipped")):
+            outcomes[tid] = outcome
     return outcomes, messages
 
 

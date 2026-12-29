@@ -82,7 +82,7 @@ So 11 of 22 is the rate on repositories that have working tests and actually bre
 - **It beat the codemod clearly.** Alone, the codemod left 1 of the 22 passing.
 - **Its reasons cannot be trusted.** It handed 8 of the 11 failures back with "the tests need
   changing". That was true of 3. In two it had made a mistake itself: in `offchain`, restoring one
-  line it had loosened takes the result from 72 of 79 to 78.
+  line it had loosened takes the result from 73 of 79 to 78.
 - **It reads too long and tests too little.** The three that ran out of model calls had each run
   the tests once.
 
@@ -92,12 +92,14 @@ So 11 of 22 is the rate on repositories that have working tests and actually bre
 2. The version limit is raised and the codemod runs.
 3. The agent (Google ADK, `gemini-3.5-flash-lite`) gets 40 model calls. What it knows is in
    [`skills/`](skills), in the open SKILL.md format; it loads a skill when it needs one.
-4. Its tools enforce the rules in code: tests are read-only, `pydantic.v1` and limits below
-   version 2 are refused, and it cannot say "done" while a test fails.
+4. Its tools enforce the rules in code: tests and the settings pytest reads are read-only,
+   `pydantic.v1` and limits below version 2 are refused, and it cannot say "done" while a test
+   fails or after a change it has not tested.
 5. `scripts/regrade.py` applies the final patch to a fresh clone in a new container without a
    network, and compares test by test.
 
 Strangers' code runs only in containers. It has network access only while its packages install.
+It cannot write to the repository's `.git` folder, because git on the host obeys what is in there.
 
 ## What went wrong on the way
 
@@ -115,6 +117,27 @@ attempt tried a version that works, my installer ignored it, and the agent moved
 does not. The other 9 of the agent's 10
 come from its first attempt.
 
+### Found later, by reading the code
+
+The referee had gaps, although all its tests passed. Each now has a test that failed before its
+fix (`tests/test_found_by_reading.py`). **I checked the 11 successes against the stricter rules:
+none had used a gap,** so the result stands.
+
+- A changed test file with a space in its name was not noticed.
+- The old version could be brought back with `from pydantic import BaseModel, v1`, or by raising the
+  limit in some ways of writing it, such as `~=1.10`.
+- The agent could have switched off warnings in the settings pytest reads, or added its own
+  `pydantic` folder.
+- It could say "done" after a failed install, or after changing a file without testing again.
+- A repository's install script could leave a command that git then ran on my computer, outside the
+  container. Nothing suggests that one did.
+- Editing a file with Windows line endings changed every line of it.
+- An attempt that broke off because the AI service was down would have counted as a failure. None
+  had.
+
+Not run since: the upgrades themselves. The new agent tools have only been tested without Docker
+and without an AI.
+
 ## Limits
 
 - One model, one migration, and one counted attempt each. Another run would differ a little.
@@ -131,5 +154,7 @@ pip install -e ".[dev,agent]" && pytest
 docker build -t upshift-runner:1 runner
 python scripts/upgrade.py --only jasujm/hrefs --no-agent   # the codemod alone
 python scripts/upgrade.py                                  # resumes where it stopped
-python scripts/regrade.py && python scripts/report.py
+python scripts/regrade.py && python scripts/report.py --out my-results
 ```
+
+The first upgrade command writes to `runs/codemod.jsonl`; the last line needs the full run.

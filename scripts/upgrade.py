@@ -145,7 +145,9 @@ def upgrade(c: dict, model: str, budget: int, use_agent: bool) -> dict:
     )  # fmt: skip
     if ws.infra_error:
         raise sandbox.InfraError(ws.infra_error)
-    patch = make_patch(repo, ws.created)
+    # What the pins, the codemod and the agent changed, and nothing the tests wrote.
+    touched = {*rec["pins_changed"], *cm["files_changed"], *ws.edited}
+    patch = make_patch(repo, ws.created, only=touched)
     write_patch(RUNS / "patches" / f"{slug(name)}.agent.patch", patch)
     g = grade(name, commit, patch, baseline, WORK / "grade", "grade")
     rec["agent_grade"] = g.as_dict()
@@ -192,6 +194,10 @@ def main() -> int:
         if err.startswith("daily quota"):
             print(f"{c['name']}: stopped on the daily quota; run again after it resets")
             return 3
+        if err and not rec["agent"]["finished"]:
+            # The model was away or the program broke. Neither says anything about the upgrade.
+            print(f"{c['name']}: not recorded, the attempt broke off ({err[:200]})", flush=True)
+            continue
         with out.open("a", encoding="utf-8") as fh:
             fh.write(json.dumps(rec) + "\n")
         print(f"{c['name']:<50} {rec['result']}", flush=True)

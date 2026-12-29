@@ -26,7 +26,7 @@ def run(repo: Path) -> dict:
     p = subprocess.run(
         [
             "docker", "run", "--rm", "--memory", sandbox.MEMORY,
-            "-v", f"{TOOLS_VOLUME}:/tools", "-v", f"{sandbox.docker_path(repo)}:/src",
+            "-v", f"{TOOLS_VOLUME}:/tools", *sandbox.mounts(repo),
             "-w", "/src", sandbox.IMAGE, "sh", "-c", script,
         ],
         capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=1200,

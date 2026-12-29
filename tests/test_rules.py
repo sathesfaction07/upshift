@@ -4,7 +4,7 @@ import pytest
 
 from upshift import scan
 from upshift.sandbox import installable, parse_junit
-from upshift.workspace import PIN_BELOW_2, Refused, Workspace, group_failures, signature
+from upshift.workspace import Refused, Workspace, group_failures, pins_below_2, signature
 
 
 @pytest.mark.parametrize(
@@ -25,7 +25,7 @@ from upshift.workspace import PIN_BELOW_2, Refused, Workspace, group_failures, s
     ],
 )
 def test_pin_below_2(text, caps_below_2):
-    assert bool(PIN_BELOW_2.search(text)) is caps_below_2
+    assert pins_below_2(text) is caps_below_2
 
 
 @pytest.mark.parametrize(
@@ -92,7 +92,7 @@ def test_cannot_finish_done_with_failures(tmp_path):
     ws = make_repo(tmp_path)
     with pytest.raises(Refused, match="still has failures"):
         ws.finish("done")
-    ws.test_runs, ws.last_failing = 1, {"tests.test_models::test_x"}
+    ws.edits_tested, ws.last_failing = 0, {"tests.test_models::test_x"}
     with pytest.raises(Refused, match="still has failures"):
         ws.finish("done")
     ws.finish("needs_human", "test_code", "the test asserts a v1 error message")

@@ -39,10 +39,10 @@ what is left: make every test that passed with Pydantic v1 pass with Pydantic 2 
 Start by loading the upgrade-workflow skill and following it. Load pydantic-v2-migration or
 dependency-upgrade when you need them, and their reference files when the skill points to them.
 
-You cannot change tests, use pydantic.v1, or pin Pydantic below 2: the tools refuse. When you
-cannot finish without one of those, or a person must decide something, call finish with status
-needs_human and say why. Otherwise call finish with status done once run_tests shows nothing
-failing.
+You cannot change tests or pytest's settings, use pydantic.v1, or pin Pydantic below 2: the
+tools refuse. When you cannot finish without one of those, or a person must decide something,
+call finish with status needs_human and say why. Otherwise call finish with status done once
+run_tests shows nothing failing.
 """
 
 
@@ -50,6 +50,7 @@ def _call(fn, *args, **kwargs) -> dict[str, Any]:
     try:
         return fn(*args, **kwargs)
     except Refused as e:
+        fn.__self__.refused[fn.__name__] += 1
         return {"refused": str(e)}
 
 

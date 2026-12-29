@@ -27,7 +27,7 @@ itself, and the `pydantic.v1` fallback, which makes tests pass without upgrading
 | Claim | Evidence |
 |:--|:--|
 | 11 of 22 upgraded | `reports/results.md`, graded from clean clones without a network |
-| No success came from editing a test or using the fallback | The grader checks both, whatever the agent's tools allowed |
+| No success came from editing a test, pytest's settings or using the fallback | The grader checks all three, whatever the agent's tools allowed. Its checks had gaps; the 11 successes were checked again after they were closed |
 | The reasons were checked | `reports/causes.yaml`, read from test output and patches |
 
 ## Rollout
@@ -46,7 +46,8 @@ changing" unless it names the line in the test that uses v1. Both answer failure
 
 - **Weak tests.** An upgrade that passes 3 tests is weak evidence. Review effort should follow the
   size of the test suite.
-- **Running strangers' code.** Containers with no network, no credentials and a memory limit.
+- **Running strangers' code.** Containers with no credentials and a memory limit. They have a network
+  only while packages install, and cannot write to the `.git` folder that the host uses.
 
 ## Feedback for the product team
 
