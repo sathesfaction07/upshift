@@ -104,7 +104,7 @@ class Workspace:
 
     def _glob(self, pattern: str) -> list[Path]:
         """Files matching a pattern, inside the repository only."""
-        # Read the Windows way on every system, so C:/ and a backslash way up are refused on Linux too.
+        # Read the Windows way on every system, so that C:/ is refused on Linux too.
         given = PureWindowsPath(pattern)
         if ".." in given.parts or given.drive:
             raise Refused(f"{pattern} leads outside the repository")
