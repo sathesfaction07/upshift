@@ -21,7 +21,7 @@ import hashlib
 import re
 from collections import Counter
 from dataclasses import dataclass, field
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 from packaging.specifiers import InvalidSpecifier, SpecifierSet
 
@@ -104,7 +104,9 @@ class Workspace:
 
     def _glob(self, pattern: str) -> list[Path]:
         """Files matching a pattern, inside the repository only."""
-        if ".." in Path(pattern).parts:
+        # Read the Windows way on every system, so C:/ and a backslash way up are refused on Linux too.
+        given = PureWindowsPath(pattern)
+        if ".." in given.parts or given.drive:
             raise Refused(f"{pattern} leads outside the repository")
         try:
             found = sorted(self.repo.glob(pattern))

@@ -149,7 +149,7 @@ def test_refusals_are_counted(ws):
 # --- reading and editing files ---------------------------------------------------------------
 
 
-@pytest.mark.parametrize("pattern", ["../*", "../**/*.py", "", "C:/*", "/*"])
+@pytest.mark.parametrize("pattern", ["../*", "..\\*", "../**/*.py", "", "C:/*", "/*"])
 def test_a_pattern_leading_outside_is_refused_and_does_not_end_the_run(ws, pattern):
     (ws.repo.parent / "secret.py").write_text("KEY = 1\n")
     for tool in (ws.list_files, lambda p: ws.search("KEY", p)):
